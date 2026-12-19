@@ -3,7 +3,7 @@
 <head>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="UTF-8">
-	<title>Lambakaart</title>
+	<title>lambakaart</title>
      <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
      crossorigin=""/>
@@ -23,11 +23,11 @@
 <body>
     <div id="kaart"></div>
 	<div id="alumine">
-	<img src="lambakaart_ikoon.png" alt="Lambakaart" onclick="alert('Teretulemast Lambakaarti. Infoks vajutage sinist i tähega nuppu.')" height=30>
+	<img src="lambakaart_ikoon.png" alt="Lambakaart" onclick="alert('Teretulemast lambakaarti. Infoks vajutage sinist i tähega nuppu.')" height=30>
 	<img id="eemalda" src="lambakaart_eemalda.png" height=30 title="Eemalda marker"> 
-	<img src="info.png" title="Info" height=30 onclick="alert('Teretulemast lambakaarti! See leht on veel beeta. Tähelepanu! Kõik siin lehel olev info ei pruugi olla tõene! Koha lisamiseks kliki kohal kuhu tahad koha panna ja vajuta all olevat + nuppu ja kirjuta mis seal on. Suumimiseks saab näiteks kasutada nn pinchi. Kõik kollase markeriga märgistatud kohad on lambakaartide omad. Aluskaarti tegi OpenStreetMap, see on peamiselt õige. Kui tahad infot lambakaartides oleva koha kohta vajuta kollasele markerile. Siis tuleb popup mis näitab mis seal on. Muidugi see ei pruugi õige olla! Roheline marker on üleval nurgas on lihtsalt logo.')">
+	<img src="info.png" title="Info" height=30 onclick="alert('Teretulemast lambakaarti! Tähelepanu! Kõik siin lehel olev info ei pruugi olla tõene! Koha lisamiseks kliki kohal kuhu tahad koha panna ja vajuta all olevat + nuppu ja kirjuta mis seal on. Suumimiseks saab näiteks kasutada nn pinchi. Kõik kollase markeriga märgistatud kohad on lambakaartide omad. Aluskaarti tegi OpenStreetMap, see on peamiselt õige. Kui tahad infot lambakaartides oleva koha kohta vajuta kollasele markerile. Siis tuleb popup mis näitab mis seal on. Muidugi see ei pruugi õige olla!')">
 	<img id="lisakoht" src="lisakoht.png" title="Lisa koht" height=30>
-	<a href="/" alt="4lammast lehele"><img src="/favicon.ico" height=30></a>
+	<a href="/" alt="4lammast lehele"><img src="/ldikoon.svg" height=30></a>
 	</div>
 	<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
@@ -36,7 +36,6 @@
 	    import { createClient } from "https://esm.sh/@supabase/supabase-js"
 		const s = createClient("https://iqrrffhjxakqvlshonbr.supabase.co", "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlxcnJmZmhqeGFrcXZsc2hvbmJyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjAzNTAxMzgsImV4cCI6MjA3NTkyNjEzOH0.kqOJ9Ui08Z8dXLGSE3dKXRl436_OKkqli3hbTrQAufA");
 		var latlng = null;
-		alert("Uuenduse-uuendus! 4lammast muudab 19. detsembril oma nime ja aadressi. Tulevane aadress on: lmbnljd.github.io.");
 	    var marker = null;
 		var sisestus = null;
 		var info2 = null;
